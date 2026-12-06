@@ -118,7 +118,7 @@ The parking-slot information is also displayed on the **Wokwi Serial Monitor** u
 17. Repeat the process continuously.
 
 ---
-## program
+## Program
 ~~~
 #include "stm32l0xx_hal.h"
 #include <stdio.h"
